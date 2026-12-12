@@ -1,0 +1,33 @@
+model,feature,coefficient
+M2: Traditional,intercept,0.08627256261574806
+M2: Traditional,k_rate,0.699583244344135
+M2: Traditional,bb_rate,0.1684627552702869
+M2: Traditional,age,-0.0012514547560816122
+M2: Traditional,batters_faced,-2.1885361505546985e-06
+M2: Traditional,start_rate,-0.0016597101706766803
+M3: Advanced,intercept,0.09595191276853618
+M3: Advanced,k_rate,0.5414502579209536
+M3: Advanced,bb_rate,0.02875724773614388
+M3: Advanced,age,-0.0011011994917248607
+M3: Advanced,batters_faced,-3.981151296822416e-07
+M3: Advanced,start_rate,-0.001417641056665384
+M3: Advanced,whiff_pct,0.23712149985374478
+M3: Advanced,chase_pct,-0.10864709859518913
+M3: Advanced,csw_rate,0.011662359779775564
+M4: Pitch Characteristics,intercept,-0.17282461884219572
+M4: Pitch Characteristics,k_rate,0.48504246998658784
+M4: Pitch Characteristics,bb_rate,0.019754389474538867
+M4: Pitch Characteristics,age,-0.0007300061038926706
+M4: Pitch Characteristics,batters_faced,-3.934759552329595e-06
+M4: Pitch Characteristics,start_rate,0.0014880747548331687
+M4: Pitch Characteristics,whiff_pct,0.18876598375716028
+M4: Pitch Characteristics,chase_pct,-0.09401835989705484
+M4: Pitch Characteristics,csw_rate,0.09548410018117913
+M4: Pitch Characteristics,four_seam_velocity,0.002284813851373566
+M4: Pitch Characteristics,four_seam_spin,2.0492175090251752e-05
+M4: Pitch Characteristics,four_seam_ivb,-0.00030314737453283257
+M4: Pitch Characteristics,four_seam_usage,0.004733958808374063
+M4: Pitch Characteristics,missingindicator_four_seam_velocity,-0.0008024960497274733
+M4: Pitch Characteristics,missingindicator_four_seam_spin,-0.0008024960497271693
+M4: Pitch Characteristics,missingindicator_four_seam_ivb,-0.0008024960497272457
+M4: Pitch Characteristics,missingindicator_four_seam_usage,-0.000802496049727586

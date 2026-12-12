@@ -1,0 +1,26 @@
+model,feature,vif
+M2: Traditional,start_rate,2.77472357443491
+M2: Traditional,batters_faced,2.6554276285950786
+M2: Traditional,bb_rate,1.1400442307942664
+M2: Traditional,k_rate,1.105519604974962
+M2: Traditional,age,1.0915834628975132
+M3: Advanced,whiff_pct,6.178223480463151
+M3: Advanced,k_rate,4.746533428889017
+M3: Advanced,start_rate,2.787797070865751
+M3: Advanced,csw_rate,2.7766658382809952
+M3: Advanced,batters_faced,2.6622707268478085
+M3: Advanced,bb_rate,2.1211343439370385
+M3: Advanced,chase_pct,1.9467186661114548
+M3: Advanced,age,1.1168011517039378
+M4: Pitch Characteristics,whiff_pct,6.467417148873754
+M4: Pitch Characteristics,k_rate,5.563244471977749
+M4: Pitch Characteristics,csw_rate,3.482256161503232
+M4: Pitch Characteristics,start_rate,2.9566520215208167
+M4: Pitch Characteristics,batters_faced,2.728180000501707
+M4: Pitch Characteristics,bb_rate,2.152589797856191
+M4: Pitch Characteristics,chase_pct,2.0415823778235285
+M4: Pitch Characteristics,four_seam_velocity,1.6300024361078373
+M4: Pitch Characteristics,four_seam_usage,1.6171057957550703
+M4: Pitch Characteristics,four_seam_ivb,1.4038596161443964
+M4: Pitch Characteristics,four_seam_spin,1.2817423687338076
+M4: Pitch Characteristics,age,1.2758039538192785
