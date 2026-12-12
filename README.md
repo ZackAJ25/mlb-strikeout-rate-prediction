@@ -68,6 +68,96 @@ By combining baseball domain knowledge, statistical analysis, and programming, t
 - Matplotlib
 - Git and GitHub
 
+## Environment Requirements
+
+This project was developed and tested using the following
+environment:
+
+- Python 3.14.3
+- macOS
+- SQLite 3.50.4
+- Visual Studio Code
+- Git and GitHub
+
+All third-party Python dependencies and their exact versions
+are recorded in `requirements.txt`.
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ZackAJ25/mlb-strikeout-rate-prediction.git
+cd mlb-strikeout-rate-prediction
+```
+
+### 2. Create a virtual environment
+
+```bash
+python3.14 -m venv .venv
+```
+
+### 3. Activate the virtual environment
+
+macOS/Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+Windows (PowerShell):
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+### 4. Install project dependencies
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+### 5. Verify dependency compatibility
+
+```bash
+python -m pip check
+```
+
+## Environment Verification
+
+To verify that the research environment is configured
+correctly, execute the following command from the
+project root:
+
+```bash
+python src/verify_environment.py
+```
+
+The verification script performs the following checks:
+
+- Imports required Python research libraries.
+- Displays Python, package, and SQLite versions.
+- Performs descriptive statistical calculations using NumPy.
+- Creates and manipulates a pandas DataFrame.
+- Calculates individual and aggregate pitcher strikeout rates.
+- Creates a temporary in-memory SQLite database.
+- Imports pitching data into a SQL table.
+- Executes SQL retrieval and filtering queries.
+
+The script uses synthetic pitching data and does not require
+external data downloads.
+
+Successful execution concludes with:
+
+```text
+Environment verification completed successfully.
+```
+
+The environment was tested on macOS using Python 3.14.3.
+Compatibility with other operating systems and Python
+versions has not yet been verified.
+
 ## Project Structure
 
 | Directory | Description |
